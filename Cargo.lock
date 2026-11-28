@@ -4,4 +4,13 @@ version = 4
 
 [[package]]
 name = "calculator"
-version = "1.0.0"
+version = "1.1.0"
+dependencies = [
+ "owo-colors",
+]
+
+[[package]]
+name = "owo-colors"
+version = "4.4.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "83aa311bb2fea0015723819d8bb5a009ed8587a124a6e05e5d2a7462b23f7edc"
