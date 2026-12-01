@@ -27,16 +27,16 @@ pub fn math_power(x: f32, y: f32) -> f32
 {
     x.powf(y)
 }
-pub fn math_factorial(n: u128) -> u128
+pub fn math_factorial(n: u128) -> Option<u128>
 {
     let mut result: u128 = 1;
 
     for i in 1..=n
     {
-        result *= i;
+        result = result.checked_mul(i)?;
     }
 
-    result
+    Some(result)
 }
 pub fn math_sqrt(n: f32) -> f32
 {
